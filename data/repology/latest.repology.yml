@@ -1,14 +1,3 @@
-- repo: parabola
-  subrepo: extra
-  srcname: soft-serve
-  binname: soft-serve
-  visiblename: soft-serve
-  version: 0.12.4
-  origversion: 0.12.4-1
-  status: newest
-  summary: A self-hosted Git server for the command line
-  licenses:
-    - MIT
 - repo: aur
   srcname: soft-serve-git
   binname: soft-serve-git
@@ -97,6 +86,17 @@
   version: 0.11.6
   origversion: null
   status: outdated
+  summary: Tasty, self-hosted Git server for the command line
+  maintainers:
+    - prinn.dev@pm.me
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: soft-serve
+  visiblename: soft-serve
+  version: 0.12.4
+  origversion: null
+  status: newest
   summary: Tasty, self-hosted Git server for the command line
   maintainers:
     - prinn.dev@pm.me
