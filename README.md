@@ -39,7 +39,7 @@ Total: **25,078** lines of code across **270** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,268 · **Forks**: 271 · **Open issues**: 259 · **Contributors**: 58
+- **Stars**: 7,268 · **Forks**: 272 · **Open issues**: 259 · **Contributors**: 58
 
 ## Totals (cumulative)
 
@@ -49,12 +49,12 @@ Total: **25,078** lines of code across **270** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 1 | 3 | 2 | 0 | 0 | 16 |
-| 90d | 2026-09-11 | 2 | 3 | 4 | 0 | 3 | 27 |
-| last180d | 2026-06-13 | 5 | 20 | 8 | 2 | 5 | 59 |
-| 360d | 2025-12-15 | 10 | 46 | 12 | 31 | 24 | 103 |
-| last720d | 2024-12-20 | 18 | 135 | 14 | 44 | 39 | 243 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 1 | 3 | 2 | 0 | 0 | 16 |
+| 90d | 2026-09-12 | 2 | 3 | 4 | 0 | 3 | 27 |
+| last180d | 2026-06-14 | 5 | 20 | 8 | 2 | 5 | 59 |
+| 360d | 2025-12-16 | 10 | 46 | 12 | 31 | 24 | 103 |
+| last720d | 2024-12-21 | 18 | 135 | 14 | 44 | 39 | 243 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for soft-serve lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:27:37Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:04:49Z._
