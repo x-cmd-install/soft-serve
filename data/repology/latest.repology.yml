@@ -1,25 +1,3 @@
-- repo: nix_stable_25_05
-  srcname: soft-serve
-  visiblename: soft-serve
-  version: 0.8.5
-  origversion: null
-  status: outdated
-  summary: Tasty, self-hosted Git server for the command line
-  maintainers:
-    - penguwin@penguwin.eu
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: soft-serve
-  visiblename: soft-serve
-  version: 0.11.5
-  origversion: null
-  status: outdated
-  summary: Tasty, self-hosted Git server for the command line
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
 - repo: aur
   srcname: soft-serve-git
   binname: soft-serve-git
@@ -78,6 +56,28 @@
   summary: Tasty, self-hosted Git server for the command line
   maintainers:
     - penguwin@penguwin.eu
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: soft-serve
+  visiblename: soft-serve
+  version: 0.8.5
+  origversion: null
+  status: outdated
+  summary: Tasty, self-hosted Git server for the command line
+  maintainers:
+    - penguwin@penguwin.eu
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: soft-serve
+  visiblename: soft-serve
+  version: 0.11.5
+  origversion: null
+  status: outdated
+  summary: Tasty, self-hosted Git server for the command line
+  maintainers:
+    - fallback-mnt-nix@repology
   licenses:
     - MIT
 - repo: nix_stable_26_05
@@ -154,6 +154,18 @@
     - MIT
   categories:
     - Unspecified
+- repo: vaur
+  srcname: soft-serve-git
+  binname: soft-serve-git
+  visiblename: soft-serve-git
+  version: 0.5.4.r1.gdb3bc9b
+  origversion: 0.5.4.r1.gdb3bc9b-1
+  status: rolling
+  summary: A tasty, self-hostable Git server for the command line
+  maintainers:
+    - chocobo1@aur
+  licenses:
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: soft-serve
