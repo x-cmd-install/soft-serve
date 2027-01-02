@@ -43,18 +43,18 @@ Total: **25,078** lines of code across **270** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 482 · **Open PRs**: 14 · **Closed issues**: 184 · **Open issues**: 75 · **Commits**: 1076
+- **Releases**: 54 · **Merged PRs**: 482 · **Open PRs**: 12 · **Closed issues**: 184 · **Open issues**: 75 · **Commits**: 1076
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-03 | 2 | 3 | 4 | 0 | 3 | 18 |
-| last180d | 2026-07-05 | 5 | 17 | 8 | 2 | 5 | 59 |
-| 360d | 2026-01-06 | 10 | 46 | 12 | 31 | 22 | 96 |
-| last720d | 2025-01-11 | 17 | 127 | 14 | 43 | 37 | 233 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-04 | 2 | 3 | 4 | 0 | 2 | 18 |
+| last180d | 2026-07-06 | 5 | 17 | 7 | 2 | 5 | 59 |
+| 360d | 2026-01-07 | 10 | 45 | 10 | 31 | 22 | 96 |
+| last720d | 2025-01-12 | 17 | 127 | 12 | 43 | 37 | 233 |
 
 ## Release assets
 
@@ -95,16 +95,6 @@ Total: **25,078** lines of code across **270** files in the top 5 languages.
 | [soft-serve_0.12.4_x86.apk](https://github.com/charmbracelet/soft-serve/releases/download/v0.12.4/soft-serve_0.12.4_x86.apk) | 10.7 MiB | `other` |
 | [soft-serve_0.12.4_x86_64.apk](https://github.com/charmbracelet/soft-serve/releases/download/v0.12.4/soft-serve_0.12.4_x86_64.apk) | 11.2 MiB | `other` |
 
-## Distribution status
-
-Reported by **16** distros on [repology.org](https://repology.org/project/soft-serve). **6** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.12.4` | ✅ latest |
-| Nix unstable | `0.12.4` | ✅ latest |
-| Void | `0.12.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for soft-serve lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `soft-serve` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -114,4 +104,4 @@ Install metadata for soft-serve lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:41:27Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:56:54Z._
